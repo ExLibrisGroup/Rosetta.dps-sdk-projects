@@ -5,7 +5,7 @@
 <!--  Log4j Configuration                                                  -->
 <!--                                                                       -->
 <!-- ===================================================================== -->
-<!-- $Id: log4j_template.xml 18470 2010-03-18 10:25:03Z zvifa $ -->
+<!-- $Id$ -->
 <!--
    | For more configuration infromation and examples see the Jakarta Log4j
    | owebsite: http://jakarta.apache.org/log4j

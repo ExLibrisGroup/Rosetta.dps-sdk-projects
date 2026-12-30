@@ -10,23 +10,23 @@ import javax.xml.bind.annotation.XmlType;
 
 
 /**
- * <p>Java class for setMembersInfo complex type.
+ * <p>Java class for setMembersInfo complex type</p>.
  * 
- * <p>The following schema fragment specifies the expected content contained within this class.
+ * <p>The following schema fragment specifies the expected content contained within this class.</p>
  * 
  * <pre>
- * &lt;complexType name="setMembersInfo">
- *   &lt;complexContent>
- *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType">
- *       &lt;sequence>
- *         &lt;element name="numberOfIesAdded" type="{http://www.w3.org/2001/XMLSchema}long"/>
- *         &lt;element name="numberOfIesNotAdded" type="{http://www.w3.org/2001/XMLSchema}long"/>
- *         &lt;element name="setId" type="{http://www.w3.org/2001/XMLSchema}long" minOccurs="0"/>
- *         &lt;element name="iEsNotAddedList" type="{http://dps.exlibris.com/}paExecutionError" maxOccurs="unbounded" minOccurs="0"/>
- *       &lt;/sequence>
- *     &lt;/restriction>
- *   &lt;/complexContent>
- * &lt;/complexType>
+ * &lt;complexType name="setMembersInfo"&gt;
+ *   &lt;complexContent&gt;
+ *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+ *       &lt;sequence&gt;
+ *         &lt;element name="numberOfIesAdded" type="{http://www.w3.org/2001/XMLSchema}long"/&gt;
+ *         &lt;element name="numberOfIesNotAdded" type="{http://www.w3.org/2001/XMLSchema}long"/&gt;
+ *         &lt;element name="setId" type="{http://www.w3.org/2001/XMLSchema}long" minOccurs="0"/&gt;
+ *         &lt;element name="iEsNotAddedList" type="{http://dps.exlibris.com/}paExecutionError" maxOccurs="unbounded" minOccurs="0"/&gt;
+ *       &lt;/sequence&gt;
+ *     &lt;/restriction&gt;
+ *   &lt;/complexContent&gt;
+ * &lt;/complexType&gt;
  * </pre>
  * 
  * 
@@ -105,24 +105,27 @@ public class SetMembersInfo {
     /**
      * Gets the value of the iEsNotAddedList property.
      * 
-     * <p>
-     * This accessor method returns a reference to the live list,
+     * <p>This accessor method returns a reference to the live list,
      * not a snapshot. Therefore any modification you make to the
      * returned list will be present inside the JAXB object.
-     * This is why there is not a <CODE>set</CODE> method for the iEsNotAddedList property.
+     * This is why there is not a <CODE>set</CODE> method for the iEsNotAddedList property.</p>
      * 
      * <p>
      * For example, to add a new item, do as follows:
+     * </p>
      * <pre>
-     *    getIEsNotAddedList().add(newItem);
+     * getIEsNotAddedList().add(newItem);
      * </pre>
      * 
      * 
      * <p>
      * Objects of the following type(s) are allowed in the list
      * {@link PaExecutionError }
+     * </p>
      * 
      * 
+     * @return
+     *     The value of the iEsNotAddedList property.
      */
     public List<PaExecutionError> getIEsNotAddedList() {
         if (iEsNotAddedList == null) {
